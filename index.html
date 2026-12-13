@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0c14">
+  <title>Entrar | CivilityCS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login-civilitycs.css">
+  <script type="module" src="login-civilitycs.js"></script>
+</head>
+<body>
+  <main class="login-shell">
+    <section class="brand-panel" aria-label="Sobre a CivilityCS">
+      <div class="brand-top">
+        <a class="brand" href="#" aria-label="CivilityCS página inicial">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>Civility<span class="brand-light">CS</span></span>
+        </a>
+        <span class="secure-label"><span class="secure-dot"></span> ACESSO SEGURO</span>
+      </div>
+
+      <div class="brand-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span> GESTÃO INTELIGENTE DE OBRAS</span>
+        <h1>Sua próxima obra<br>começa <span>aqui.</span></h1>
+        <p>Materiais, equipes e etapas da construção civil em um só lugar. Entre para manter cada projeto no ritmo certo.</p>
+      </div>
+
+      <div class="construction-art" aria-hidden="true">
+        <div class="blueprint-grid"></div>
+        <div class="project-chip"><span class="chip-icon">⌂</span><span><b>OBRA EM ANDAMENTO</b><small>Residencial Horizonte</small></span><i></i></div>
+        <svg class="site-illustration" viewBox="0 0 620 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="ground-line" d="M25 342H585"/>
+          <path class="crane-line" d="M149 342V77M101 77H403M149 77L100 101M149 77L187 101M393 77V115M382 115H405M393 115V156"/>
+          <path class="crane-line faint" d="M115 77V342M149 90H393M149 104H393M149 118H393M149 132H393"/>
+          <path class="building-fill" d="M245 342V190L285 163H450V342H245Z"/>
+          <path class="building-line" d="M245 342V190L285 163H450V342M245 190H450M285 163V342M340 163V342M395 163V342M245 235H450M245 280H450M245 320H450"/>
+          <path class="building-line thin" d="M258 204H274V226H258zM302 179H324V218H302zM357 179H379V218H357zM412 179H434V218H412zM300 250H324V270H300zM356 250H380V270H356zM412 250H436V270H412zM300 292H324V312H300zM356 292H380V312H356zM412 292H436V312H412z"/>
+          <path class="scaffold" d="M222 342V211M212 211H258M212 249H258M212 288H258M212 326H258M213 211L257 249M257 211L213 249M213 249L257 288M257 249L213 288M213 288L257 326M257 288L213 326"/>
+          <path class="crane-line cable" d="M402 77V171L428 197"/>
+          <path class="load" d="M411 197H444V220H411zM408 220H447"/>
+          <circle class="site-dot" cx="149" cy="77" r="6"/>
+          <path class="measure" d="M475 191V340M470 197H480M470 340H480M472 260H478M472 320H478"/>
+          <text class="measure-text" x="485" y="274">12 m</text>
+        </svg>
+        <div class="inventory-chip"><span class="inventory-icon">▦</span><span><b>ESTOQUE DE MATERIAIS</b><small><i></i> Cimento &nbsp; <i></i> Aço &nbsp; <i></i> Concreto</small></span><span class="inventory-arrow">↗</span></div>
+      </div>
+
+      <div class="brand-footer"><span>© 2025 CIVILITYCS</span><span>GESTÃO PARA CONSTRUÇÃO CIVIL</span></div>
+    </section>
+
+    <section class="form-panel" aria-labelledby="form-title">
+      <div class="mobile-brand brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Civility<span class="brand-light">CS</span></span>
+      </div>
+      <div class="form-wrap">
+        <div class="form-heading">
+          <span class="form-kicker">PORTAL DA CONSTRUTORA</span>
+          <h2 id="form-title">Acesse sua conta</h2>
+          <p>Insira seus dados para entrar na plataforma.</p>
+        </div>
+
+        <form id="login-form" novalidate>
+          <label for="email">E-mail</label>
+          <div class="input-wrap">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="m5 7 7 5.5L19 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <input id="email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" required>
+          </div>
+
+          <div class="password-label-row"><label for="password">Senha</label><a class="text-link" href="#recuperar">Esqueceu a senha?</a></div>
+          <div class="input-wrap">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.3" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 1 1 8 0v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="15" r="1.2" fill="currentColor"/></svg>
+            <input id="password" name="password" type="password" placeholder="Digite sua senha" autocomplete="current-password" required minlength="8">
+            <button class="toggle-password" type="button" aria-label="Mostrar senha" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.8 12s3.2-6 9.2-6 9.2 6 9.2 6-3.2 6-9.2 6-9.2-6-9.2-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+          </div>
+
+          <div class="form-options"><label class="remember"><input type="checkbox" name="remember"><span class="checkmark"></span><span>Manter conectado</span></label></div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <button class="submit-button" type="submit"><span>Entrar na plataforma</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="logout-button" id="logout-button" type="button" hidden>Sair da conta</button>
+        </form>
+
+        <div class="signup-prompt">Ainda não tem uma conta? <a href="#criar-conta">Fale com seu administrador</a></div>
+      </div>
+      <div class="form-footer"><span>PRIVACIDADE &nbsp;·&nbsp; TERMOS DE USO</span><span><i class="footer-dot"></i> TODOS OS SISTEMAS OPERACIONAIS</span></div>
+    </section>
+  </main>
+</body>
+</html>
